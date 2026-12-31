@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover beaches, temples, and countries with Travel Explorer.">
+  <title>Travel Explorer | Travel Recommendations</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Travel Explorer</a>
+    <nav class="nav-bar" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <form class="search-form" id="searchForm" role="search">
+        <label class="sr-only" for="searchInput">Search travel recommendations</label>
+        <input id="searchInput" type="search" placeholder="Search beaches, temples, countries...">
+        <button type="submit">Search</button>
+        <button type="button" class="button-secondary" id="clearButton">Clear</button>
+      </form>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">FIND YOUR NEXT ADVENTURE</p>
+        <h1>Explore the world, one destination at a time.</h1>
+        <p>Discover beautiful beaches, inspiring temples, and fascinating countries. Search for a destination and let your next journey begin.</p>
+        <a class="button-link" href="#recommendations">Explore recommendations</a>
+      </div>
+    </section>
+
+    <section class="section intro" id="recommendations">
+      <p class="eyebrow">TRAVEL INSPIRATION</p>
+      <h2>Where would you like to go?</h2>
+      <p>Type <strong>beach</strong>, <strong>temple</strong>, or <strong>country</strong> in the search box above to see hand-picked travel ideas.</p>
+      <div id="searchMessage" class="search-message" aria-live="polite">Showing popular destinations to get you started.</div>
+      <div id="results" class="results-grid">
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Tropical beach with turquoise water">
+          <div class="card-content"><span class="tag">Beach</span><h3>Whitehaven Beach, Australia</h3><p>Soft white sand and clear blue water make this a memorable coastal escape.</p></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Sunny tropical beach and ocean">
+          <div class="card-content"><span class="tag">Beach</span><h3>Navagio Beach, Greece</h3><p>A dramatic cove surrounded by high cliffs and brilliant blue sea.</p></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1606293926075-69a00db57783?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ancient temple architecture">
+          <div class="card-content"><span class="tag">Temple</span><h3>Angkor Wat, Cambodia</h3><p>Explore an extraordinary temple complex and its rich history.</p></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1563492065599-3520f775eeed?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Temple in Bali surrounded by greenery">
+          <div class="card-content"><span class="tag">Temple</span><h3>Tanah Lot, Indonesia</h3><p>A celebrated sea temple set against a beautiful coastal landscape.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><p>© 2026 Travel Explorer. Discover responsibly.</p></footer>
+</body>
+</html>

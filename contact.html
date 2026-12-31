@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Travel Explorer</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Travel Explorer</a>
+    <nav class="nav-bar" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html" aria-current="page">Contact Us</a>
+      <form class="search-form" id="searchForm" role="search"><label class="sr-only" for="searchInput">Search travel recommendations</label><input id="searchInput" type="search" placeholder="Search beaches, temples, countries..."><button type="submit">Search</button><button type="button" class="button-secondary" id="clearButton">Clear</button></form>
+    </nav>
+  </header>
+  <main class="page-main">
+    <section class="page-heading"><p class="eyebrow">LET'S CONNECT</p><h1>Contact Us</h1><p>Have a question or a destination suggestion? Send us a message.</p></section>
+    <section class="contact-layout">
+      <div class="content-panel"><h2>Get in touch</h2><p>We welcome questions, feedback, and ideas for future travel recommendations.</p><p><strong>Email:</strong> <a href="mailto:hello@travelexplorer.example">hello@travelexplorer.example</a></p><p><strong>Response time:</strong> We aim to respond within two business days.</p></div>
+      <form class="contact-form" action="mailto:hello@travelexplorer.example" method="post" enctype="text/plain">
+        <h2>Send us an email</h2>
+        <label for="name">Your name</label><input id="name" name="name" type="text" required>
+        <label for="email">Your email</label><input id="email" name="email" type="email" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="6" required></textarea>
+        <button type="submit">Send message</button>
+        <p class="form-note">This form opens your default email application to send the message.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><p>© 2026 Travel Explorer. Discover responsibly.</p></footer>
+</body>
+</html>
